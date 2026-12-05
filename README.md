@@ -1,3 +1,5 @@
+> **Status (December 2026).** The notebooks here are exploratory and are **not** the source of the results in the paper. They use a Heston simulator and at most one day of 1-minute `yfinance` bars for `ES=F`, not tick-level order-book data. `symmetric_nash_optimal_trajectory` uses the effective impact `eta + beta*N`, but the open-loop Nash value for a linear-quadratic crowding cost is `eta + a(N+1)/2`. The reproducible code for the paper is at https://github.com/Nube1/Deep-Reinforcement-Learning-for-OR.
+
 # Deep Reinforcement Learning for Optimal Execution
 
 This project applies Deep Reinforcement Learning (DRL) to the optimal execution problem in financial markets. Specifically, it uses the Proximal Policy Optimization (PPO) algorithm to learn an execution strategy that minimizes the combination of temporary impact costs and inventory risk while accounting for permanent market impact.
